@@ -1,5 +1,11 @@
 # fuma-content
 
+## 1.4.1
+
+### Patch Changes
+
+- 1c455ad: read frontmatter at the end of a file, in an empty block, and after a UTF-8 byte order mark
+
 ## 1.4.0
 
 ### Minor Changes
